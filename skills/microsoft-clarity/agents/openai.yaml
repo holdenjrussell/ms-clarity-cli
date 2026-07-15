@@ -1,0 +1,12 @@
+interface:
+  display_name: "Microsoft Clarity"
+  short_description: "Analyze Clarity behavior and UX friction"
+  default_prompt: "Use $microsoft-clarity to analyze Clarity behavior, cluster UX friction, and recommend evidence-backed fixes."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "clarity"
+      description: "Microsoft Clarity MCP server for analytics, recordings, and documentation"
+      transport: "stdio"
+policy:
+  allow_implicit_invocation: true

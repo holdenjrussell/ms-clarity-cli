@@ -1,0 +1,40 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ms-clarity-cli"
+version = "0.1.0"
+description = "Brand-neutral Microsoft Clarity MCP and warehouse command line toolkit"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Holden Russell" },
+]
+dependencies = [
+  "psycopg[binary]>=3.2,<4",
+]
+
+[project.optional-dependencies]
+dev = [
+  "build>=1.2,<2",
+  "pytest>=8.3,<9",
+  "ruff>=0.11,<1",
+]
+
+[project.scripts]
+ms-clarity = "ms_clarity_cli.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ms_clarity_cli"]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
