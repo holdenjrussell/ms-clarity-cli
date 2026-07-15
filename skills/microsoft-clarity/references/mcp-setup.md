@@ -3,7 +3,7 @@
 ## Prerequisites
 
 - Python 3.10 or newer
-- Node.js 16 or newer with `npx`
+- A currently supported Node.js release with `npx`
 - The `ms-clarity` CLI installed from this repository
 - A Microsoft Clarity project Data Export API token
 

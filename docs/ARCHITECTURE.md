@@ -45,7 +45,7 @@ Environment variables override the local config file. The config path is selecte
 - Python 3.10 or newer
 - PostgreSQL
 - `psycopg` 3
-- Node.js 16 or newer with `npx`
+- A currently supported Node.js release with `npx`
 - `@microsoft/clarity-mcp-server` 2.0.1, the current upstream release at packaging time
 
 Primary references:
